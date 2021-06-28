@@ -1,0 +1,4 @@
+<br>
+
+![ schema ](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F53446bbe-8244-49c8-b3b9-646a415be548%2FquokkaBoardSchema.jpg?id=48b7b24e-1eae-4ed0-aa88-4332eb037a46&table=block&spaceId=5e66077a-2a28-4aee-896f-1d5147c55235&width=3840&userId=2b4b78e6-4d6c-4212-8d42-a9f74fa62710&cache=v2)
+[ 확대보기 ](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F53446bbe-8244-49c8-b3b9-646a415be548%2FquokkaBoardSchema.jpg?id=48b7b24e-1eae-4ed0-aa88-4332eb037a46&table=block&spaceId=5e66077a-2a28-4aee-896f-1d5147c55235&width=3840&userId=2b4b78e6-4d6c-4212-8d42-a9f74fa62710&cache=v2)
