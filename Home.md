@@ -1,0 +1,1 @@
+<a href="https://github.com/codestates/quokkaBoard-server/wiki"> 위키 이동 </a>
