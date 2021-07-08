@@ -3,7 +3,7 @@
    * [Work](https://github.com/codestates/quokkaBoard-client/wiki/Work)
    * [Team Rule](https://github.com/codestates/quokkaBoard-client/wiki/Team-Rules)  
 3. PLAN
-   * [Requirements](https://github.com/codestates/quokkaBoard-client/wiki/Requirements)
+   * [Requirements](https://github.com/codestates/quokkaBoard-server/wiki/Requirements)
    * [DB schema](https://github.com/codestates/quokkaBoard-client/wiki/DB-Schema)
    * [Wireframe](https://github.com/codestates/quokkaBoard-client/wiki/Wireframe)
    * [API](https://github.com/codestates/quokkaBoard-client/wiki/API)
