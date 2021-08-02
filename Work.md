@@ -53,7 +53,7 @@
 
 **Stack**: Nodejs, Express, Mysql, TypeORM, oAuth2.0, JWT, Socket.io, Node mailer, becrypt, CloudFront, Route53, RDS, EC2, S3
 
-**Contribution** (진행 중): 
+**Contribution**:
 
 </details>
 
@@ -70,6 +70,6 @@
 
 **Stack**: Nodejs, Express, Mysql, TypeORM, oAuth2.0, JWT, Socket.io, Node mailer, becrypt, CloudFront, Route53, RDS, EC2, S3
 
-**Contribution** (진행 중): 
+**Contribution**: 
 
 </details>
