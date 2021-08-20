@@ -1,5 +1,7 @@
 #### Team 12 Coco
 
+[프로젝트 문서](https://alkaline-painter-c95.notion.site/Quokka-Board-Document-c3bbb9af22364533a42401705a35e968)
+
 # 프로젝트 소개
 
 여러분은 협업을 어떻게 진행하고 계시나요? 
